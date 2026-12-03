@@ -1,0 +1,12 @@
+# Step 1: Create and activate a Python virtual environment (Windows PowerShell)
+python -m venv venv
+.\venv\Scripts\Activate.ps1
+
+# Step 2: Install all required dependencies
+pip install -r requirements.txt
+
+# Step 3: Generate users.csv, feedback.csv, and performance_analysis_report.png
+python nlp_majorproject.py
+
+# Step 4: Launch the Streamlit web application
+streamlit run app.py
